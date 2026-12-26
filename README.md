@@ -2,7 +2,7 @@
 
 DocuPilot is a comprehensive loan application processing system that leverages AI agents for document classification, field extraction, eligibility assessment, and automated decision-making.
 
-## 🏗️ System Architecture
+## System Architecture
 
 ### Core Components
 
@@ -15,7 +15,7 @@ DocuPilot is a comprehensive loan application processing system that leverages A
    - Officer review interface
    - AI tools integration
    - Document verification and approval workflow
-   - Comprehensive audit trail
+   - Saved officer status updates and comments
 
 3. **AI Agents**
    - **Eligibility Agent** (`agents/eligibility_agent/`) - Loan eligibility assessment
@@ -28,7 +28,7 @@ DocuPilot is a comprehensive loan application processing system that leverages A
    - Azure Blob Storage for document storage
    - Azure Cognitive Search for RAG-based document queries
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -92,7 +92,7 @@ DocuPilot is a comprehensive loan application processing system that leverages A
    streamlit run loan_officer_dashboard.py --server.port 8501
    ```
 
-## 📋 End-to-End Workflow
+## End-to-End Workflow
 
 ### 1. Customer Journey
 1. **Document Upload**: Customer uploads required documents (PAN, Passport, Bank Statement, ITR, Credit Report)
@@ -112,9 +112,9 @@ DocuPilot is a comprehensive loan application processing system that leverages A
 2. **Document Review**: Side-by-side view of documents and extracted data
 3. **AI Tools**: Access to verification, compliance, and eligibility agents
 4. **Decision Making**: Approve, reject, or request additional information
-5. **Audit Trail**: Complete history of all actions and decisions
+5. **Review Record**: Officer status updates and comments are saved with each document
 
-## 🤖 AI Agents
+## AI Agents
 
 ### Eligibility Agent
 - **Purpose**: Assess loan eligibility based on extracted financial data
@@ -137,14 +137,10 @@ DocuPilot is a comprehensive loan application processing system that leverages A
 - **Features**: State management, agent coordination, status tracking
 - **Endpoint**: `http://localhost:8002`
 
-## 📊 Monitoring & Compliance
+## Monitoring & Compliance
 
-### Audit Trail
-- Complete logging of all system actions
-- User action tracking
-- AI decision logging
-- Compliance reporting
-- Exportable audit reports
+### Review Record
+- Saves the latest officer status and comments for each document
 
 ### Dashboard Features
 - Real-time application status
@@ -153,7 +149,7 @@ DocuPilot is a comprehensive loan application processing system that leverages A
 - AI tool integration
 - RAG-based document assistant
 
-## 🔧 Configuration
+## Configuration
 
 ### Document Types Supported
 - PAN Card
@@ -169,7 +165,7 @@ DocuPilot is a comprehensive loan application processing system that leverages A
 - Banking behavior analysis
 - Tax filing consistency
 
-## 🧪 Testing
+## Testing
 
 Run individual components:
 
@@ -188,7 +184,7 @@ curl -X POST "http://localhost:8001/send-notification" \
      -d '{"applicant_id": "test123", "customer_name": "Test User", "customer_email": "test@example.com", "eligibility_decision": {"decision": "Yes"}, "notification_type": "eligibility"}'
 ```
 
-## 📈 Scaling & Production
+## Scaling & Production
 
 ### Performance Considerations
 - Use Azure Functions for document processing at scale
@@ -205,7 +201,7 @@ curl -X POST "http://localhost:8001/send-notification" \
 - Custom metrics for business KPIs
 - Alerting for system failures and anomalies
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -213,19 +209,18 @@ curl -X POST "http://localhost:8001/send-notification" \
 4. Add tests for new functionality
 5. Submit a pull request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🆘 Support
+## Support
 
 For support and questions:
 - Check the documentation in each component's folder
-- Review the audit trail for debugging
 - Check service logs for error details
 - Ensure all Azure services are properly configured
 
-## 🔮 Roadmap
+## Roadmap
 
 - [ ] Advanced fraud detection algorithms
 - [ ] Multi-language document support
